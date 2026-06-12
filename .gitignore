@@ -1,0 +1,11 @@
+*.zip
+*.rar
+*.tar
+*.gz
+storage/logs/*
+node_modules/
+vendor/
+storage/logs/*.log
+public/assets/documents/Individual-Form_old.pdf
+public/frontend/images/slider/1263654.gif
+public/frontend_14-02/images/slider/1263654.gif

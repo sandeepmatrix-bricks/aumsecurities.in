@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /admin
+Disallow: /login
+Disallow: /phpunit.xml
+Disallow: /.htaccess
+Disallow: /.env
+Disallow: /cdn-cgi/
+Allow: /public/
+
+Sitemap: https://aumsecurities.in/sitemap.xml
